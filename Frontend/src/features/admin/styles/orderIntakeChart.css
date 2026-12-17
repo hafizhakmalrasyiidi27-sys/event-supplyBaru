@@ -1,0 +1,408 @@
+/* =========================================
+   EVENT SUPPLY COMMAND CENTER
+   Compact Order Intake Chart
+   ========================================= */
+
+.es-order-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+/* CHART HEADER */
+
+.es-order-chart__heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.es-order-chart__heading > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.es-order-chart .es-admin-dashboard__panel-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.es-order-chart .es-admin-dashboard__panel-description {
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* REPORTING PERIOD */
+
+.es-order-chart__period {
+  max-width: 100%;
+  padding: 6px 9px;
+
+  background: var(--es-surface-soft);
+  color: var(--es-text-muted);
+
+  border: 1px solid var(--es-border-soft);
+  border-radius: 7px;
+
+  font-size: 10px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+}
+
+/* TOTAL ORDER SUMMARY */
+
+.es-order-chart__summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.es-order-chart__summary span {
+  color: var(--es-text-muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.es-order-chart__summary strong {
+  color: var(--es-primary);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* CHART CANVAS */
+
+.es-order-chart__canvas {
+  display: flex;
+  align-items: center;
+  justify-content: safe center;
+
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.es-order-chart__canvas svg {
+  display: block;
+  width: 100%;
+  min-width: 300px;
+  height: auto;
+  max-height: 190px;
+  font-family: inherit;
+}
+
+/* SVG VISUAL ELEMENTS */
+
+.es-order-chart__grid-line {
+  stroke: var(--es-border);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.es-order-chart__axis-label {
+  fill: var(--es-text-muted);
+  font-size: 12px;
+}
+
+.es-order-chart__bar-track {
+  fill: var(--es-neutral-bg);
+}
+
+.es-order-chart__bar {
+  fill: var(--es-illustration-accent);
+  transition: fill var(--es-transition-normal);
+}
+
+.es-order-chart__bar--active {
+  fill: var(--es-primary);
+}
+
+.es-order-chart__bar-label {
+  fill: var(--es-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* INTERACTIVE MONTH SELECTOR */
+
+.es-order-chart__month-selector {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.es-order-chart__month {
+  min-width: 0;
+  min-height: 32px;
+  padding: 6px 4px;
+
+  border: 1px solid var(--es-border-soft);
+  border-radius: 7px;
+
+  background: var(--es-surface-soft);
+  color: var(--es-text-muted);
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background-color var(--es-transition-normal),
+    color var(--es-transition-normal);
+}
+
+.es-order-chart__month:hover {
+  background: var(--es-secondary);
+  color: var(--es-primary);
+}
+
+.es-order-chart__month--active,
+.es-order-chart__month--active:hover {
+  background: var(--es-primary);
+  border-color: var(--es-primary);
+  color: #ffffff;
+}
+
+.es-order-chart__month:focus-visible {
+  outline: var(--es-focus-ring);
+  outline-offset: 2px;
+}
+
+/* SELECTED MONTH DETAIL */
+
+.es-order-chart__selected-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: 6px;
+  padding: 8px 10px;
+
+  background: var(--es-surface-soft);
+  border: 1px solid var(--es-border-soft);
+  border-radius: 8px;
+
+  font-size: 11px;
+}
+
+.es-order-chart__selected-detail span {
+  color: var(--es-text-muted);
+}
+
+.es-order-chart__selected-detail strong {
+  color: var(--es-primary);
+  font-weight: 600;
+}
+
+/* CHART LEGEND */
+
+.es-order-chart__legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding-top: 8px;
+  border-top: 1px solid var(--es-border-soft);
+
+  color: var(--es-text-muted);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.es-order-chart__legend-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  background: var(--es-primary);
+  border-radius: 50%;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .es-order-chart {
+    gap: 12px;
+  }
+
+  .es-order-chart__heading {
+    flex-direction: column;
+  }
+
+  .es-order-chart__summary strong {
+    font-size: 26px;
+  }
+
+  .es-order-chart__canvas svg {
+    max-height: 220px;
+  }
+
+  .es-order-chart__month-selector {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .es-order-chart__month {
+    min-height: 44px;
+  }
+
+  .es-order-chart__selected-detail {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+
+@media (pointer: coarse) {
+  .es-order-chart__month {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .es-order-chart__selected-detail {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .es-order-chart__bar,
+  .es-order-chart__month {
+    transition: none;
+  }
+}
+
+/* ==========================================
+   EVENT SUPPLY COMMAND CENTER
+   ORDER INTAKE PERIOD FILTER
+   ========================================== */
+
+.es-order-chart__heading
+> .es-order-chart__period-controls {
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  min-width: 0;
+}
+
+/* PERIOD DROPDOWN */
+
+.es-order-chart__period-select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 130px;
+  min-height: 32px;
+
+  padding: 6px 10px;
+
+  background: var(--es-secondary);
+  color: var(--es-primary);
+
+  border: 1px solid var(--es-border);
+  border-radius: 7px;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+
+  cursor: pointer;
+}
+
+.es-order-chart__period-select:hover:not(:disabled) {
+  border-color: var(--es-primary);
+}
+
+.es-order-chart__period-select:focus-visible {
+  outline: 2px solid var(--es-primary);
+  outline-offset: 2px;
+}
+
+.es-order-chart__period-select:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* READABLE DATE RANGE */
+
+.es-order-chart__period-controls
+.es-order-chart__period {
+  background: transparent;
+  border: none;
+  padding: 2px 0;
+
+  color: var(--es-text-muted);
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: right;
+}
+
+/* FILTER AVAILABILITY */
+
+.es-order-chart__filter-note {
+  color: var(--es-text-muted);
+  font-size: 10px;
+}
+
+/* DYNAMIC MONTH SELECTOR */
+
+.es-order-chart__month-selector {
+  grid-template-columns:
+    repeat(
+      var(--es-visible-months, 6),
+      minmax(0, 1fr)
+    );
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .es-order-chart__heading
+  > .es-order-chart__period-controls {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .es-order-chart__period-controls
+  .es-order-chart__period {
+    text-align: left;
+  }
+
+  .es-order-chart__month-selector {
+    grid-template-columns:
+      repeat(
+        min(var(--es-visible-months, 6), 3),
+        minmax(0, 1fr)
+      );
+  }
+
+  .es-order-chart__period-select {
+    min-height: 40px;
+  }
+
+}
+
+@media (pointer: coarse) {
+
+  .es-order-chart__period-select {
+    min-height: 44px;
+  }
+
+}

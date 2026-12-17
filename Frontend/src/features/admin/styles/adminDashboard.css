@@ -1,0 +1,631 @@
+
+/* =========================================
+   EVENT SUPPLY - ADMIN DASHBOARD OVERVIEW
+   Requirement A01 - P0
+   ========================================= */
+
+.es-admin-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  width: 100%;
+  min-width: 0;
+
+  color: var(--es-text);
+}
+
+/* =========================================
+   DEMO DATA BANNER
+   ========================================= */
+
+.es-admin-dashboard__demo-banner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+
+  padding: 14px 18px;
+
+  background: var(--es-secondary);
+  color: var(--es-primary);
+
+  border: 1px solid #dbeafe;
+  border-left: 4px solid var(--es-primary);
+  border-radius: 10px;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.es-admin-dashboard__demo-banner strong {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+/* =========================================
+   PAGE INTRODUCTION
+   ========================================= */
+
+.es-admin-dashboard__intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  min-width: 0;
+}
+
+.es-admin-dashboard__title {
+  margin: 0;
+
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+
+  color: var(--es-text);
+}
+
+.es-admin-dashboard__description {
+  margin: 8px 0 0;
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  color: var(--es-text-muted);
+}
+
+/* =========================================
+   STATISTICS GRID
+   ========================================= */
+
+.es-admin-dashboard__statistics {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+
+  gap: 20px;
+
+  min-width: 0;
+}
+
+/* =========================================
+   STATISTIC CARD ENHANCEMENT
+   Scoped to Admin Dashboard only
+   ========================================= */
+
+.es-admin-dashboard__statistics .admin-stat-card {
+  min-width: 0;
+  height: 100%;
+
+  padding: 20px;
+
+  background: var(--es-surface);
+  border: 1px solid var(--es-border);
+  border-radius: var(--es-radius);
+
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.035);
+
+  transition:
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.es-admin-dashboard__statistics .admin-stat-card:hover {
+  border-color: #bfdbfe;
+
+  box-shadow:
+    0 4px 14px rgba(1, 56, 128, 0.08);
+}
+
+.es-admin-dashboard__statistics .admin-stat-card__header {
+  align-items: center;
+  gap: 10px;
+}
+
+.es-admin-dashboard__statistics .admin-stat-card__title {
+  min-width: 0;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  color: var(--es-text-muted);
+}
+
+.es-admin-dashboard__statistics .admin-stat-card__value {
+  margin: 18px 0 8px;
+
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+
+  color: var(--es-text);
+}
+
+.es-admin-dashboard__statistics .admin-stat-card__description {
+  margin: 0;
+
+  font-size: 12px;
+  line-height: 1.5;
+
+  color: var(--es-text-muted);
+}
+
+.es-admin-dashboard__statistics .admin-stat-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  background: var(--es-secondary);
+  color: var(--es-primary);
+
+  border-radius: 12px;
+}
+
+.es-admin-dashboard__statistics .admin-stat-card__icon svg {
+  display: block;
+
+  width: 28px;
+  height: 28px;
+}
+
+/* =========================================
+   SHARED DASHBOARD CONTENT PANEL
+   Prepared for charts and activities
+   ========================================= */
+
+.es-admin-dashboard__panel {
+  min-width: 0;
+
+  padding: 24px;
+
+  background: var(--es-surface);
+  border: 1px solid var(--es-border);
+  border-radius: var(--es-radius);
+
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.035);
+}
+
+.es-admin-dashboard__panel-title {
+  margin: 0;
+
+  color: var(--es-text);
+
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.es-admin-dashboard__panel-description {
+  margin: 6px 0 0;
+
+  font-size: 13px;
+  line-height: 1.6;
+
+  color: var(--es-text-muted);
+}
+
+/* =========================================
+   DASHBOARD CONTENT GRID
+   ========================================= */
+
+.es-admin-dashboard__analytics-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.6fr) minmax(0, 1fr);
+
+  gap: 20px;
+}
+
+.es-admin-dashboard__details-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1024px) {
+
+  .es-admin-dashboard {
+    gap: 20px;
+  }
+
+  .es-admin-dashboard__statistics {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 16px;
+  }
+
+  .es-admin-dashboard__analytics-grid,
+  .es-admin-dashboard__details-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .es-admin-dashboard__panel {
+    padding: 20px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .es-admin-dashboard {
+    gap: 20px;
+  }
+
+  .es-admin-dashboard__title {
+    font-size: 22px;
+  }
+
+  .es-admin-dashboard__description {
+    font-size: 13px;
+  }
+
+  .es-admin-dashboard__demo-banner {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+
+  .es-admin-dashboard__statistics {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card {
+    padding: 14px;
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card__header {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card__title {
+    font-size: 12px;
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card__value {
+    margin-top: 12px;
+    font-size: 26px;
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card__description {
+    font-size: 11px;
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card__icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card__icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .es-admin-dashboard__panel {
+    padding: 16px;
+  }
+
+  .es-admin-dashboard__panel-title {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE DEVICES
+   ========================================= */
+
+@media (max-width: 360px) {
+
+  .es-admin-dashboard__statistics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-admin-dashboard__statistics .admin-stat-card__header {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .es-admin-dashboard__title {
+    font-size: 20px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .es-admin-dashboard__statistics .admin-stat-card {
+    transition: none;
+  }
+}
+
+
+/* =========================================
+   EVENT SUPPLY COMMAND CENTER BENTO OVERVIEW
+   ========================================= */
+
+.es-admin-dashboard {
+  gap: var(--es-content-gap);
+}
+
+/* Compact demo indicator */
+
+.es-admin-dashboard__demo-banner {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* Hero + statistics layout */
+
+.es-admin-dashboard__overview-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.62fr)
+    minmax(0, 1fr);
+
+  align-items: stretch;
+  gap: 12px;
+  min-width: 0;
+}
+
+/* 2 x 2 statistic cards */
+
+.es-admin-dashboard__overview-grid
+.es-admin-dashboard__statistics {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  grid-template-rows:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 10px;
+  min-width: 0;
+}
+
+.es-admin-dashboard__stat-slot {
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Compact statistic cards */
+
+.es-admin-dashboard__stat-slot .admin-stat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  min-width: 0;
+  height: 100%;
+  padding: 12px;
+
+  background: var(--es-surface);
+  border: 1px solid var(--es-border-soft);
+  border-radius: 12px;
+  box-shadow: var(--es-shadow-sm);
+}
+
+.es-admin-dashboard__stat-slot
+.admin-stat-card__header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 5px;
+  margin-bottom: 4px;
+}
+
+.es-admin-dashboard__stat-slot
+.admin-stat-card__title {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.es-admin-dashboard__stat-slot
+.admin-stat-card__value {
+  margin: 2px 0 4px;
+  font-size: clamp(24px, 2vw, 32px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.es-admin-dashboard__stat-slot
+.admin-stat-card__description {
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.es-admin-dashboard__stat-slot
+.admin-stat-card__icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+/* Total Vendors: soft blue */
+
+.es-admin-dashboard__stat-slot--vendors
+.admin-stat-card {
+  background: var(--es-gradient-soft);
+  border-color: transparent;
+}
+
+/* Total Orders: primary blue */
+
+.es-admin-dashboard__stat-slot--orders
+.admin-stat-card {
+  background: var(--es-primary);
+  border-color: transparent;
+}
+
+.es-admin-dashboard__stat-slot--orders
+.admin-stat-card__value {
+  color: #ffffff;
+}
+
+.es-admin-dashboard__stat-slot--orders
+.admin-stat-card__title,
+
+.es-admin-dashboard__stat-slot--orders
+.admin-stat-card__description {
+  color: #dbeafe;
+}
+
+.es-admin-dashboard__stat-slot--orders
+.admin-stat-card__icon {
+  background: rgba(255,255,255,0.14);
+  color: #ffffff;
+}
+
+/* Analytics proportions */
+
+.es-admin-dashboard__analytics-grid {
+  grid-template-columns:
+    minmax(0, 1.62fr)
+    minmax(0, 1fr);
+
+  gap: 12px;
+}
+
+.es-admin-dashboard__panel {
+  padding: 16px;
+  border-radius: var(--es-card-radius);
+  box-shadow: var(--es-shadow-sm);
+}
+
+/* Tablet and narrower workspace */
+
+@media (max-width: 1200px) {
+
+  .es-admin-dashboard__overview-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-admin-dashboard__overview-grid
+  .es-admin-dashboard__statistics {
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+
+    grid-template-rows: auto;
+  }
+
+}
+
+@media (max-width: 1024px) {
+
+  .es-admin-dashboard__analytics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-admin-dashboard__overview-grid
+  .es-admin-dashboard__statistics {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .es-admin-dashboard__overview-grid {
+    gap: 10px;
+  }
+
+  .es-admin-dashboard__stat-slot
+  .admin-stat-card {
+    padding: 12px;
+    min-height: 105px;
+  }
+
+  .es-admin-dashboard__stat-slot
+  .admin-stat-card__value {
+    font-size: 26px;
+  }
+
+  .es-admin-dashboard__panel {
+    padding: 14px;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .es-admin-dashboard__overview-grid
+  .es-admin-dashboard__statistics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+}
+
+
+/* COMMAND CENTER OPERATIONAL GRID */
+
+.es-admin-dashboard__details-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 12px;
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .es-admin-dashboard__details-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+/* COMPACT OPERATIONAL ALIGNMENT */
+
+.es-admin-dashboard__details-grid {
+  align-items: start;
+}
+
+.es-admin-dashboard__details-grid > .es-admin-dashboard__panel {
+  height: auto;
+  min-height: 0;
+}

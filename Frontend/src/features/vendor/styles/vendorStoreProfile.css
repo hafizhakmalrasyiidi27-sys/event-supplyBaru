@@ -1,0 +1,972 @@
+/* Event Supply - Vendor Store Profile V02 */
+
+.es-vprofile {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--es-text, #0f172a);
+}
+
+.es-vprofile *,
+.es-vprofile *::before,
+.es-vprofile *::after {
+  box-sizing: border-box;
+}
+
+.es-vprofile p,
+.es-vprofile h2,
+.es-vprofile h3,
+.es-vprofile dl,
+.es-vprofile dd {
+  margin: 0;
+}
+
+.es-vprofile-demo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: var(--es-primary, #013880);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.es-vprofile-demo svg {
+  flex-shrink: 0;
+}
+
+.es-vprofile-main-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.55fr)
+    minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.es-vprofile-side-grid {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.es-vprofile-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 20px;
+  background: var(--es-surface, #ffffff);
+  border: 1px solid var(--es-border, #e2e8f0);
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, .025);
+}
+
+.es-vprofile-card__heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.es-vprofile-card__heading > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.es-vprofile-card__heading h2 {
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.es-vprofile-card__heading p {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--es-text-muted, #64748b);
+}
+
+.es-vprofile-card__heading > svg {
+  color: var(--es-primary, #013880);
+  flex-shrink: 0;
+}
+
+/* Store identity */
+
+.es-vprofile-store {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  min-width: 0;
+  background: var(--es-secondary, #e8f1fc);
+  border-radius: 12px;
+}
+
+.es-vprofile-store__icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #ffffff;
+  color: var(--es-primary, #013880);
+}
+
+.es-vprofile-store__identity {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.es-vprofile-store__identity h3 {
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  color: var(--es-primary, #013880);
+}
+
+.es-vprofile-store__identity p {
+  font-size: 12px;
+  color: var(--es-text-muted, #64748b);
+}
+
+/* Profile fields */
+
+.es-vprofile-fields {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.es-vprofile-fields > div {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.es-vprofile-fields dt {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--es-text-muted, #64748b);
+}
+
+.es-vprofile-fields dd {
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.es-vprofile-fields--owner {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.es-vprofile-divider {
+  height: 1px;
+  background: var(--es-border, #e2e8f0);
+}
+
+/* Verification banner */
+
+.es-vprofile-status-banner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid;
+  border-radius: 12px;
+}
+
+.es-vprofile-status-banner > svg {
+  flex-shrink: 0;
+}
+
+.es-vprofile-status-banner__content {
+  flex: 1;
+  min-width: 120px;
+}
+
+.es-vprofile-status-banner h2 {
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.es-vprofile-status-banner p {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.es-vprofile-status-banner--warning {
+  color: #92400e;
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.es-vprofile-status-banner--success {
+  color: #166534;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.es-vprofile-status-banner--danger {
+  color: #991b1b;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.es-vprofile-status-banner--neutral {
+  color: #475569;
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+/* Verification timeline */
+
+.es-vprofile-progress {
+  display: grid;
+  list-style: none;
+  gap: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.es-vprofile-progress__step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  padding-bottom: 20px;
+}
+
+.es-vprofile-progress__step:not(:last-child)::after {
+  position: absolute;
+  content: "";
+  top: 30px;
+  bottom: 0;
+  left: 14px;
+  width: 2px;
+  background: #e2e8f0;
+}
+
+.es-vprofile-progress__step:last-child {
+  padding-bottom: 0;
+}
+
+.es-vprofile-progress__marker {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.es-vprofile-progress__step--complete
+.es-vprofile-progress__marker {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.es-vprofile-progress__step--current
+.es-vprofile-progress__marker {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.es-vprofile-progress__step--failed
+.es-vprofile-progress__marker {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.es-vprofile-progress__step strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.es-vprofile-progress__step p {
+  margin-top: 4px;
+  color: var(--es-text-muted, #64748b);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Evidence and feedback */
+
+.es-vprofile-evidence {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--es-border, #e2e8f0);
+  border-radius: 10px;
+  background: var(--es-surface-soft, #f8fafc);
+}
+
+.es-vprofile-evidence > svg {
+  flex-shrink: 0;
+  color: var(--es-primary, #013880);
+}
+
+.es-vprofile-evidence > div {
+  min-width: 0;
+}
+
+.es-vprofile-evidence strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.es-vprofile-evidence p,
+.es-vprofile-evidence small {
+  display: block;
+  margin-top: 4px;
+  color: var(--es-text-muted, #64748b);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.es-vprofile-feedback {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #991b1b;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+/* Business eligibility */
+
+.es-vprofile-eligibility {
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.es-vprofile-eligibility p {
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+.es-vprofile-eligibility--active {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.es-vprofile-eligibility--restricted {
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.es-vprofile-eligibility__list {
+  display: grid;
+  gap: 9px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.es-vprofile-eligibility__list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.es-vprofile-eligibility__list li span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--es-secondary, #e8f1fc);
+  color: var(--es-primary, #013880);
+}
+
+/* Verification history */
+
+.es-vprofile-record-count {
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: var(--es-secondary, #e8f1fc);
+  color: var(--es-primary, #013880);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.es-vprofile-empty-history {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 24px 12px;
+  border-radius: 10px;
+  background: var(--es-surface-soft, #f8fafc);
+  color: var(--es-text-muted, #64748b);
+}
+
+.es-vprofile-empty-history strong {
+  font-size: 14px;
+}
+
+.es-vprofile-empty-history p {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.es-vprofile-history {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.es-vprofile-history li {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+}
+
+.es-vprofile-history__icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--es-secondary, #e8f1fc);
+  color: var(--es-primary, #013880);
+}
+
+.es-vprofile-history__content {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--es-border, #e2e8f0);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.es-vprofile-history__content strong {
+  font-size: 14px;
+}
+
+.es-vprofile-history__content small {
+  color: var(--es-text-muted, #64748b);
+  font-size: 11px;
+}
+
+.es-vprofile-history__content p {
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.es-vprofile-history__statuses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+/* Buttons and feedback */
+
+.es-vprofile-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 15px;
+  border: 1px solid var(--es-primary, #013880);
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--es-primary, #013880);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.es-vprofile-button--outline {
+  background: #ffffff;
+  color: var(--es-primary, #013880);
+}
+
+.es-vprofile-button--full {
+  width: 100%;
+}
+
+.es-vprofile-button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.es-vprofile-button:not(:disabled):hover {
+  background: #012b63;
+  color: #ffffff;
+}
+
+.es-vprofile-button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+.es-vprofile-note {
+  color: var(--es-text-muted, #64748b);
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.es-vprofile-message {
+  padding: 12px 16px;
+  border: 1px solid;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.es-vprofile-message--success {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  color: #166534;
+}
+
+.es-vprofile-message--error {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #991b1b;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .es-vprofile-main-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-vprofile-side-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+@media (max-width: 768px) {
+  .es-vprofile {
+    gap: 12px;
+  }
+
+  .es-vprofile-main-grid,
+  .es-vprofile-side-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .es-vprofile-card {
+    padding: 15px;
+    gap: 14px;
+  }
+
+  .es-vprofile-fields--owner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-vprofile-store {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .es-vprofile-store__icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .es-vprofile-store__identity h3 {
+    font-size: 16px;
+  }
+
+  .es-vprofile-status-banner {
+    padding: 12px;
+  }
+
+  .es-vprofile-status-banner p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .es-vprofile-card {
+    padding: 12px;
+  }
+
+  .es-vprofile-store {
+    align-items: flex-start;
+  }
+
+  .es-vprofile-card__heading
+  .es-vprofile-button {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   V02 - BALANCED PROFILE LAYOUT
+   ========================================== */
+
+.es-vprofile {
+  gap: 14px;
+}
+
+.es-vprofile-main-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.4fr)
+    minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.es-vprofile-primary-column,
+.es-vprofile-secondary-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.es-vprofile-card {
+  padding: 16px;
+  gap: 13px;
+  border-radius: 14px;
+}
+
+.es-vprofile-card__heading h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.es-vprofile-card__heading p {
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+/* Compact store identity */
+
+.es-vprofile-store {
+  padding: 12px;
+  gap: 12px;
+}
+
+.es-vprofile-store__icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+}
+
+.es-vprofile-store__identity {
+  gap: 4px;
+}
+
+.es-vprofile-store__identity h3 {
+  font-size: 17px;
+}
+
+.es-vprofile-fields {
+  gap: 11px;
+}
+
+.es-vprofile-fields > div {
+  gap: 3px;
+}
+
+.es-vprofile-fields dd {
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.es-vprofile-fields dt {
+  font-size: 12px;
+}
+
+/* Compact verification progress */
+
+.es-vprofile-progress__step {
+  grid-template-columns: 28px minmax(0, 1fr);
+  padding-bottom: 14px;
+  gap: 9px;
+}
+
+.es-vprofile-progress__marker {
+  width: 28px;
+  height: 28px;
+}
+
+.es-vprofile-progress__step:not(:last-child)::after {
+  top: 28px;
+  left: 13px;
+}
+
+.es-vprofile-progress__step:last-child {
+  padding-bottom: 0;
+}
+
+.es-vprofile-progress__step p {
+  margin-top: 3px;
+}
+
+.es-vprofile-evidence {
+  padding: 10px;
+}
+
+/* Compact business eligibility */
+
+.es-vprofile-eligibility {
+  padding: 10px 12px;
+}
+
+.es-vprofile-eligibility__list {
+  gap: 6px;
+}
+
+/* Compact verification history */
+
+.es-vprofile-empty-history {
+  padding: 18px 10px;
+  gap: 6px;
+}
+
+.es-vprofile-empty-history > svg {
+  width: 30px;
+  height: 30px;
+}
+
+.es-vprofile-empty-history strong {
+  font-size: 13px;
+}
+
+.es-vprofile-empty-history p {
+  font-size: 11px;
+}
+
+.es-vprofile-history {
+  gap: 8px;
+}
+
+.es-vprofile-history__content {
+  padding: 10px;
+}
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+
+  .es-vprofile-main-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .es-vprofile,
+  .es-vprofile-main-grid,
+  .es-vprofile-primary-column,
+  .es-vprofile-secondary-column {
+    gap: 12px;
+  }
+
+  .es-vprofile-card {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .es-vprofile-store__icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .es-vprofile-store__identity h3 {
+    font-size: 15px;
+  }
+
+  .es-vprofile-fields--owner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-vprofile-empty-history {
+    padding: 14px 10px;
+  }
+
+}
+
+
+/* ==========================================
+   V02 - FINAL ALIGNED PROFILE GRID
+   ========================================== */
+
+.es-vprofile-main-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 14px;
+  align-items: stretch;
+}
+
+/* Flatten column wrappers into one grid */
+
+.es-vprofile-primary-column,
+.es-vprofile-secondary-column {
+  display: contents;
+}
+
+/* Row 1: Store Information */
+
+.es-vprofile-primary-column
+> .es-vprofile-card:first-child {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+/* Row 1: Verification Progress */
+
+.es-vprofile-secondary-column
+> .es-vprofile-card:first-child {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* Row 2: Business Eligibility */
+
+.es-vprofile-primary-column
+> .es-vprofile-card:last-child {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+/* Row 2: Verification History */
+
+.es-vprofile-secondary-column
+> .es-vprofile-card:last-child {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+/* Equal-height cards within each row */
+
+.es-vprofile-main-grid .es-vprofile-card {
+  height: 100%;
+  min-height: 0;
+  align-self: stretch;
+}
+
+/* Distribute available history space */
+
+.es-vprofile-empty-history {
+  flex: 1;
+  align-content: center;
+  justify-items: center;
+  min-height: 110px;
+}
+
+/* Improve store information density */
+
+.es-vprofile-fields--owner {
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+}
+
+.es-vprofile-store__identity h3 {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+/* Tablet & Mobile */
+
+@media (max-width: 1100px) {
+
+  .es-vprofile-main-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .es-vprofile-primary-column
+  > .es-vprofile-card:first-child {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .es-vprofile-secondary-column
+  > .es-vprofile-card:first-child {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .es-vprofile-primary-column
+  > .es-vprofile-card:last-child {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .es-vprofile-secondary-column
+  > .es-vprofile-card:last-child {
+    grid-column: 1;
+    grid-row: 4;
+  }
+
+  .es-vprofile-main-grid .es-vprofile-card {
+    height: auto;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .es-vprofile-fields--owner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-vprofile-store__identity h3 {
+    font-size: 15px;
+  }
+
+  .es-vprofile-empty-history {
+    min-height: 100px;
+  }
+
+}

@@ -1,0 +1,365 @@
+
+/* =========================================
+   EVENT SUPPLY COMMAND CENTER
+   Shared Sidebar
+   ========================================= */
+
+.es-dashboard-sidebar {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 18px 12px;
+  background: var(--es-surface);
+  color: var(--es-text);
+  border-radius: var(--es-card-radius);
+}
+
+/* BRAND */
+
+.es-dashboard-sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 6px 16px;
+  margin-bottom: 6px;
+}
+
+.es-dashboard-sidebar__brand > div:last-child {
+  min-width: 0;
+}
+
+.es-dashboard-sidebar__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  background: var(--es-gradient-primary);
+  color: #ffffff;
+  border-radius: 12px;
+}
+
+.es-dashboard-sidebar__logo svg {
+  width: 29px;
+  height: 29px;
+  display: block;
+}
+
+.es-dashboard-sidebar__brand-name {
+  display: flex;
+  flex-direction: column;
+  color: var(--es-primary);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+}
+
+.es-dashboard-sidebar__brand-name span:last-child {
+  color: var(--es-text);
+}
+
+/* WORKSPACE CARD */
+
+.es-dashboard-sidebar__workspace-card {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px;
+  margin-bottom: 20px;
+  background: var(--es-background);
+  border-radius: 10px;
+}
+
+.es-dashboard-sidebar__workspace-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background: var(--es-secondary);
+  color: var(--es-primary);
+  border-radius: 9px;
+}
+
+.es-dashboard-sidebar__workspace-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 3px;
+}
+
+.es-dashboard-sidebar__workspace-info strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.es-dashboard-sidebar__workspace-info span {
+  color: var(--es-text-muted);
+  font-size: 10px;
+}
+
+/* NAVIGATION */
+
+.es-dashboard-sidebar__navigation {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.es-dashboard-sidebar__group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.es-dashboard-sidebar__group-title {
+  margin: 0 0 5px;
+  padding: 0 10px;
+  color: var(--es-text-muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.es-dashboard-sidebar__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 10px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--es-text-secondary);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color var(--es-transition-normal),
+    color var(--es-transition-normal);
+}
+
+.es-dashboard-sidebar__item:hover:not(:disabled) {
+  background: var(--es-surface-soft);
+  color: var(--es-primary);
+}
+
+.es-dashboard-sidebar__item--active,
+.es-dashboard-sidebar__item--active:hover:not(:disabled) {
+  background: var(--es-secondary);
+  color: var(--es-primary);
+  font-weight: 600;
+}
+
+.es-dashboard-sidebar__item--active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  background: var(--es-primary);
+  border-radius: 0 3px 3px 0;
+}
+
+.es-dashboard-sidebar__item-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: var(--es-primary);
+}
+
+.es-dashboard-sidebar__item-icon svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.es-dashboard-sidebar__item > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* EVENT SUPPLY TAGLINE */
+
+.es-dashboard-sidebar__brand-message {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 24px;
+  padding: 13px 12px;
+  background: var(--es-gradient-soft);
+  border-radius: 12px;
+}
+
+.es-dashboard-sidebar__brand-message svg {
+  width: 46px;
+  height: 34px;
+}
+
+.es-dashboard-sidebar__brand-message strong {
+  font-size: 12px;
+  color: var(--es-primary);
+  line-height: 1.5;
+}
+
+.es-dashboard-sidebar__brand-message span {
+  font-size: 10px;
+  color: var(--es-text-muted);
+}
+
+/* LOGOUT */
+
+.es-dashboard-sidebar__footer {
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--es-border);
+}
+
+.es-dashboard-sidebar__logout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--es-text-muted);
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color var(--es-transition-normal);
+}
+
+.es-dashboard-sidebar__logout svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.es-dashboard-sidebar__logout:hover:not(:disabled) {
+  background: var(--es-danger-bg);
+  color: var(--es-danger);
+}
+
+.es-dashboard-sidebar__item:disabled,
+.es-dashboard-sidebar__logout:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.es-dashboard-sidebar__item:focus-visible,
+.es-dashboard-sidebar__logout:focus-visible {
+  outline: var(--es-focus-ring);
+  outline-offset: 2px;
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 768px) {
+  .es-dashboard-sidebar {
+    padding: 20px 14px;
+    border-radius: 0;
+  }
+
+  .es-dashboard-sidebar__navigation {
+    gap: 18px;
+  }
+
+  .es-dashboard-sidebar__item {
+    min-height: 46px;
+    font-size: 14px;
+  }
+
+  .es-dashboard-sidebar__item-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .es-dashboard-sidebar__item-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .es-dashboard-sidebar__brand {
+    padding-right: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .es-dashboard-sidebar__item,
+  .es-dashboard-sidebar__logout {
+    transition: none;
+  }
+}
+
+
+/* COMPACT SIDEBAR REFINEMENT */
+
+@media (min-width: 769px) {
+
+  .es-dashboard-sidebar {
+    padding: 14px 12px;
+  }
+
+  .es-dashboard-sidebar__brand {
+    padding-bottom: 12px;
+    margin-bottom: 4px;
+  }
+
+  .es-dashboard-sidebar__workspace-card {
+    margin-bottom: 14px;
+    padding: 9px;
+  }
+
+  .es-dashboard-sidebar__navigation {
+    gap: 12px;
+  }
+
+  .es-dashboard-sidebar__group {
+    gap: 2px;
+  }
+
+  .es-dashboard-sidebar__item {
+    min-height: 40px;
+    padding: 7px 9px;
+  }
+
+  .es-dashboard-sidebar__brand-message {
+    margin-top: 16px;
+    padding: 10px;
+    gap: 5px;
+  }
+
+  .es-dashboard-sidebar__brand-message svg {
+    width: 38px;
+    height: 28px;
+  }
+
+  .es-dashboard-sidebar__footer {
+    margin-top: 12px;
+    padding-top: 8px;
+  }
+
+}
+
+.es-dashboard-shell__sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}

@@ -1,0 +1,617 @@
+@import "./dashboardTokens.css";
+
+
+/* =========================================
+   EVENT SUPPLY - DASHBOARD DESIGN FOUNDATION
+   Admin Center & Vendor Center
+   ========================================= */
+
+.es-dashboard-shell {
+  /* Brand colors */
+
+
+
+  /* Neutral colors */
+
+
+
+
+
+  /* Status colors */
+
+
+
+  /* Layout */
+
+
+
+  /* Typography */
+  font-family: var(--es-font-family);
+  color: var(--es-text);
+
+  /* Main layout */
+  display: grid;
+  grid-template-columns:
+    var(--es-sidebar-width) minmax(0, 1fr);
+
+  min-height: 100vh;
+  width: 100%;
+  background: var(--es-background);
+}
+
+.es-dashboard-shell,
+.es-dashboard-shell * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SIDEBAR AREA
+   ========================================= */
+
+.es-dashboard-shell__sidebar {
+  background: var(--es-primary);
+  color: #ffffff;
+  min-width: 0;
+
+  position: sticky;
+  top: 0;
+
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* =========================================
+   WORKSPACE
+   ========================================= */
+
+.es-dashboard-shell__workspace {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  min-height: 100vh;
+}
+
+/* =========================================
+   HEADER AREA
+   ========================================= */
+
+.es-dashboard-shell__header {
+  background: var(--es-surface);
+  border-bottom: 1px solid var(--es-border);
+
+  min-height: var(--es-header-height);
+  padding: 16px 28px;
+}
+
+/* =========================================
+   MAIN CONTENT AREA
+   ========================================= */
+
+.es-dashboard-shell__content {
+  flex: 1;
+  min-width: 0;
+
+  padding: 28px;
+}
+
+/* =========================================
+   HEADER COMPONENT
+   ========================================= */
+
+.es-dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  width: 100%;
+}
+
+.es-dashboard-header__heading {
+  min-width: 0;
+}
+
+.es-dashboard-header__breadcrumb {
+  margin: 0 0 6px;
+
+  font-size: 12px;
+  color: var(--es-text-muted);
+}
+
+.es-dashboard-header__title {
+  margin: 0;
+
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--es-text);
+  overflow-wrap: anywhere;
+}
+
+.es-dashboard-header__profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  min-width: 0;
+}
+
+.es-dashboard-header__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: var(--es-secondary);
+  color: var(--es-primary);
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.es-dashboard-header__user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.es-dashboard-header__user-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--es-text);
+  overflow-wrap: anywhere;
+}
+
+.es-dashboard-header__user-role {
+  font-size: 12px;
+  color: var(--es-text-muted);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .es-dashboard-shell {
+
+  }
+
+  .es-dashboard-shell__header {
+    padding: 16px 20px;
+  }
+
+  .es-dashboard-shell__content {
+    padding: 20px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 768px) {
+  .es-dashboard-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .es-dashboard-shell__sidebar {
+    position: static;
+    height: auto;
+    max-height: none;
+  }
+
+  .es-dashboard-shell__workspace {
+    min-height: 0;
+  }
+
+  .es-dashboard-shell__header {
+    padding: 16px;
+  }
+
+  .es-dashboard-shell__content {
+    padding: 16px;
+  }
+
+  .es-dashboard-header {
+    gap: 14px;
+  }
+
+  .es-dashboard-header__title {
+    font-size: 18px;
+  }
+
+  .es-dashboard-header__avatar {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* =========================================
+   MOBILE NAVIGATION DRAWER
+   ========================================= */
+
+/* Hidden on desktop */
+
+.es-dashboard-shell__mobile-topbar {
+  display: none;
+}
+
+.es-dashboard-shell__mobile-drawer:not([open]) {
+  display: none;
+}
+
+.es-dashboard-shell__mobile-drawer {
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+
+  max-width: none;
+  max-height: none;
+
+  margin: 0;
+  padding: 0;
+  border: none;
+
+  background: transparent;
+  color: #ffffff;
+
+  overflow: hidden;
+}
+
+.es-dashboard-shell__mobile-drawer::backdrop {
+  background: rgba(15, 23, 42, 0.55);
+}
+
+/* Drawer panel */
+
+.es-dashboard-shell__drawer-panel {
+  position: relative;
+
+  width: min(300px, 85vw);
+  height: 100%;
+
+  background: var(--es-primary);
+  color: #ffffff;
+
+  box-shadow: 8px 0 30px rgba(15, 23, 42, 0.18);
+
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  animation: es-drawer-slide-in 0.22s ease-out;
+}
+
+/* Close drawer button */
+
+.es-dashboard-shell__close-menu {
+  position: absolute;
+  top: 14px;
+  right: 10px;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+
+  background: transparent;
+  color: #ffffff;
+
+  cursor: pointer;
+}
+
+.es-dashboard-shell__close-menu:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Hamburger button */
+
+.es-dashboard-shell__menu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+
+  background: transparent;
+  color: #ffffff;
+
+  cursor: pointer;
+}
+
+.es-dashboard-shell__menu-toggle:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.es-dashboard-shell__menu-toggle:focus-visible,
+.es-dashboard-shell__close-menu:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* Mobile branding */
+
+.es-dashboard-shell__mobile-brand {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Drawer animation */
+
+@keyframes es-drawer-slide-in {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* =========================================
+   MOBILE LAYOUT OVERRIDES
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .es-dashboard-shell {
+    display: block;
+    min-height: 100dvh;
+  }
+
+  /* Hide desktop sidebar */
+
+  .es-dashboard-shell__sidebar {
+    display: none;
+  }
+
+  .es-dashboard-shell__workspace {
+    min-height: 100dvh;
+  }
+
+  /* Mobile navigation topbar */
+
+  .es-dashboard-shell__mobile-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    min-height: 60px;
+    padding: 8px 12px;
+
+    background: var(--es-primary);
+    color: #ffffff;
+  }
+
+  /* Header */
+
+  .es-dashboard-shell__header {
+    min-height: auto;
+    padding: 14px 16px;
+  }
+
+  .es-dashboard-header__title {
+    font-size: 19px;
+  }
+
+  .es-dashboard-header__breadcrumb {
+    font-size: 11px;
+  }
+
+  /* Main content */
+
+  .es-dashboard-shell__content {
+    padding: 16px;
+    overflow-wrap: anywhere;
+  }
+
+  /* Reserve space for close button */
+
+  .es-dashboard-shell__drawer-panel
+  .es-dashboard-sidebar__brand {
+    padding-right: 40px;
+  }
+}
+
+/* Small mobile devices */
+
+@media (max-width: 360px) {
+
+  .es-dashboard-shell__content {
+    padding: 12px;
+  }
+
+  .es-dashboard-shell__header {
+    padding: 12px;
+  }
+
+  .es-dashboard-header__profile {
+    gap: 8px;
+  }
+
+  .es-dashboard-header__user-name {
+    font-size: 12px;
+  }
+
+  .es-dashboard-header__title {
+    font-size: 17px;
+  }
+}
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .es-dashboard-shell__drawer-panel {
+    animation: none;
+  }
+}
+
+
+/* =========================================
+   EVENT SUPPLY COMMAND CENTER WORKSPACE
+   ========================================= */
+
+.es-dashboard-shell {
+  gap: 12px;
+  padding: 12px;
+  background: var(--es-background);
+}
+
+.es-dashboard-shell__sidebar {
+  top: 12px;
+  height: calc(100vh - 24px);
+  background: var(--es-surface);
+  color: var(--es-text);
+  border: 1px solid var(--es-border-soft);
+  border-radius: var(--es-card-radius);
+}
+
+.es-dashboard-shell__workspace {
+  min-height: calc(100vh - 24px);
+}
+
+.es-dashboard-shell__header {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border-bottom: none;
+  padding: 8px 12px 12px;
+  min-height: var(--es-header-height);
+}
+
+.es-dashboard-shell__content {
+  padding: 0 12px 12px;
+}
+
+.es-dashboard-header {
+  gap: 12px;
+}
+
+.es-dashboard-header__breadcrumb {
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.es-dashboard-header__title {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+}
+
+.es-dashboard-header__profile {
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--es-surface);
+  border-radius: 12px;
+  border: 1px solid var(--es-border-soft);
+  box-shadow: var(--es-shadow-sm);
+}
+
+.es-dashboard-header__avatar {
+  width: 36px;
+  height: 36px;
+  background: var(--es-secondary);
+  color: var(--es-primary);
+  font-size: 15px;
+}
+
+.es-dashboard-header__user-name {
+  font-size: 13px;
+}
+
+.es-dashboard-header__user-role {
+  font-size: 11px;
+}
+
+.es-dashboard-shell__drawer-panel {
+  background: var(--es-surface);
+  color: var(--es-text);
+}
+
+.es-dashboard-shell__close-menu {
+  background: var(--es-background);
+  color: var(--es-primary);
+}
+
+.es-dashboard-shell__close-menu:hover {
+  background: var(--es-secondary);
+}
+
+@media (max-width: 1024px) {
+  .es-dashboard-shell {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .es-dashboard-shell__sidebar {
+    top: 10px;
+    height: calc(100vh - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .es-dashboard-shell {
+    padding: 0;
+    gap: 0;
+  }
+
+  .es-dashboard-shell__mobile-topbar {
+    background: var(--es-surface);
+    color: var(--es-primary);
+    border-bottom: 1px solid var(--es-border);
+  }
+
+  .es-dashboard-shell__menu-toggle {
+    background: var(--es-secondary);
+    color: var(--es-primary);
+  }
+
+  .es-dashboard-shell__menu-toggle:hover {
+    background: var(--es-blue-100);
+  }
+
+  .es-dashboard-shell__workspace {
+    min-height: 100dvh;
+  }
+
+  .es-dashboard-shell__header {
+    min-height: auto;
+    padding: 16px 14px;
+  }
+
+  .es-dashboard-shell__content {
+    padding: 0 14px 16px;
+  }
+
+  .es-dashboard-header__title {
+    font-size: 20px;
+  }
+}

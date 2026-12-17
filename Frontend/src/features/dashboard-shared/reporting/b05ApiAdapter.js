@@ -1,0 +1,5 @@
+import {overviewQuery,mapOverview} from './b05Contract.js';
+// Test-only transport. Live API binding and routing require FR-01/B06/DB approval.
+function apiNotAvailable(){return Object.assign(new Error('API_NOT_AVAILABLE'),{code:'API_NOT_AVAILABLE'});}
+export function createOverviewApiAdapter(options={}){const {role,transport,runtimeReady}=options;if(options.mode!=='API'||runtimeReady!==true||!['ADMIN','VENDOR'].includes(role)||typeof transport!=='function')throw apiNotAvailable();const contract=createOverviewContractTestAdapter({...options,mode:'CONTRACT_TEST'});return Object.freeze({...contract,mode:'API'});}
+export function createOverviewContractTestAdapter({role,mode,transport}={}){if(mode!=='CONTRACT_TEST'||!['ADMIN','VENDOR'].includes(role)||typeof transport!=='function')throw Error('API_NOT_AVAILABLE');return Object.freeze({role,mode,async overview(query={}){const suffix=overviewQuery(query);const r=await transport('/'+role.toLowerCase()+'/dashboard/overview'+suffix,{method:'GET',requiresAuth:true});if(r?.status!==200)throw Error('Unexpected response status');return mapOverview(r.data,role,query);}});}

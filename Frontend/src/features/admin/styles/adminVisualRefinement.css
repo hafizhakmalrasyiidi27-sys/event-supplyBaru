@@ -1,0 +1,970 @@
+/* ==========================================
+   EVENT SUPPLY COMMAND CENTER
+   Final Admin Visual Refinement
+   ========================================== */
+
+.es-admin-dashboard {
+  gap: 12px;
+}
+
+/* DEMO DATA BANNER */
+
+.es-admin-dashboard__demo-banner {
+  padding: 8px 12px;
+  font-size: 11px;
+  line-height: 1.5;
+  border-radius: 7px;
+}
+
+/* HERO AND BENTO GRID */
+
+.es-admin-dashboard__overview-grid {
+  gap: 10px;
+}
+
+.es-admin-dashboard .es-dashboard-hero {
+  box-sizing: border-box;
+  min-height: 160px;
+  padding: 16px;
+}
+
+.es-admin-dashboard .es-dashboard-hero__content {
+  gap: 8px;
+}
+
+.es-admin-dashboard .es-dashboard-hero__eyebrow {
+  padding: 4px 7px;
+  font-size: 10px;
+}
+
+.es-admin-dashboard .es-dashboard-hero__title {
+  font-size: clamp(22px, 1.9vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -0.7px;
+  white-space: pre-line;
+}
+
+.es-admin-dashboard .es-dashboard-hero__description {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.es-admin-dashboard .es-dashboard-hero__illustration {
+  max-width: 190px;
+}
+
+/* STATISTIC CARDS */
+
+.es-admin-dashboard__overview-grid
+.es-admin-dashboard__statistics {
+  gap: 8px;
+}
+
+.es-admin-dashboard
+.es-admin-dashboard__stat-slot
+.admin-stat-card {
+  padding: 10px;
+  border-radius: 11px;
+  box-sizing: border-box;
+}
+
+.es-admin-dashboard
+.es-admin-dashboard__stat-slot
+.admin-stat-card__header {
+  margin-bottom: 2px;
+}
+
+.es-admin-dashboard
+.es-admin-dashboard__stat-slot
+.admin-stat-card__icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+}
+
+.es-admin-dashboard
+.es-admin-dashboard__stat-slot
+.admin-stat-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.es-admin-dashboard
+.es-admin-dashboard__stat-slot
+.admin-stat-card__value {
+  font-size: 27px;
+  margin: 2px 0 3px;
+}
+
+.es-admin-dashboard
+.es-admin-dashboard__stat-slot
+.admin-stat-card__description {
+  font-size: 11px;
+}
+
+/* ANALYTICS AND OPERATIONAL GRID */
+
+.es-admin-dashboard__analytics-grid,
+.es-admin-dashboard__details-grid {
+  gap: 10px;
+}
+
+.es-admin-dashboard__analytics-grid
+> .es-admin-dashboard__panel {
+  min-width: 0;
+  padding: 14px;
+  border-radius: 13px;
+}
+
+/* ORDER INTAKE CHART */
+
+.es-admin-dashboard .es-order-chart {
+  gap: 8px;
+}
+
+.es-admin-dashboard
+.es-order-chart__heading
+.es-admin-dashboard__panel-title {
+  margin: 0;
+  font-size: 16px;
+}
+
+.es-admin-dashboard
+.es-order-chart__heading
+.es-admin-dashboard__panel-description {
+  margin: 3px 0 0;
+  font-size: 12px;
+}
+
+.es-admin-dashboard .es-order-chart__summary strong {
+  font-size: 28px;
+}
+
+.es-admin-dashboard .es-order-chart__canvas svg {
+  max-height: 180px;
+}
+
+.es-admin-dashboard .es-order-chart__selected-detail {
+  padding: 6px 9px;
+}
+
+.es-admin-dashboard .es-order-chart__legend {
+  padding-top: 7px;
+}
+
+/* VENDOR VERIFICATION CHART */
+
+.es-admin-dashboard .es-vendor-chart {
+  gap: 8px;
+}
+
+.es-admin-dashboard
+.es-vendor-chart__heading
+.es-admin-dashboard__panel-title {
+  margin: 0;
+  font-size: 16px;
+}
+
+.es-admin-dashboard
+.es-vendor-chart__heading
+.es-admin-dashboard__panel-description {
+  margin: 3px 0 0;
+  font-size: 12px;
+}
+
+.es-admin-dashboard .es-vendor-chart__canvas svg {
+  max-width: 160px;
+}
+
+.es-admin-dashboard .es-vendor-chart__legend {
+  gap: 3px 8px;
+}
+
+.es-admin-dashboard .es-vendor-chart__legend-item {
+  min-height: 38px;
+  padding: 4px 5px;
+}
+
+/* VENDOR TYPOGRAPHY REFINEMENT */
+
+.es-admin-dashboard .es-vendor-chart__legend-label {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.es-admin-dashboard .es-vendor-chart__legend-count {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.es-admin-dashboard .es-vendor-chart__legend-percentage {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.es-admin-dashboard .es-vendor-chart__legend-dot {
+  width: 9px;
+  height: 9px;
+}
+
+.es-admin-dashboard .es-vendor-chart__selection-detail {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.es-admin-dashboard .es-vendor-chart__pending-alert {
+  padding: 7px 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.es-admin-dashboard .es-vendor-chart__manage-button {
+  padding: 7px 9px;
+  min-height: 34px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* BOTTOM OPERATIONAL PANELS */
+
+.es-admin-dashboard__details-grid {
+  align-items: start;
+}
+
+.es-admin-dashboard__details-grid
+> .es-admin-dashboard__panel {
+  height: auto;
+  min-height: 0;
+  padding: 12px;
+  border-radius: 13px;
+}
+
+/* RECENT ACTIVITIES */
+
+.es-admin-dashboard .es-recent-activities {
+  gap: 7px;
+}
+
+.es-admin-dashboard .es-recent-activities__list {
+  gap: 5px;
+}
+
+.es-admin-dashboard .es-recent-activities__content {
+  padding: 6px 8px;
+  gap: 2px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+  .es-admin-dashboard .es-dashboard-hero {
+    min-height: 175px;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .es-admin-dashboard {
+    gap: 12px;
+  }
+
+  .es-admin-dashboard .es-dashboard-hero {
+    min-height: 170px;
+    padding: 16px;
+  }
+
+  .es-admin-dashboard__analytics-grid
+  > .es-admin-dashboard__panel,
+
+  .es-admin-dashboard__details-grid
+  > .es-admin-dashboard__panel {
+    padding: 14px;
+  }
+
+  .es-admin-dashboard .es-order-chart__canvas svg {
+    max-height: 220px;
+  }
+
+  .es-admin-dashboard .es-vendor-chart__canvas svg {
+    max-width: 180px;
+  }
+
+  .es-admin-dashboard .es-recent-activities__content {
+    padding: 9px;
+  }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+  .es-admin-dashboard .es-dashboard-hero {
+    min-height: 220px;
+  }
+
+  .es-admin-dashboard .es-dashboard-hero__title {
+    font-size: 22px;
+  }
+
+}
+
+/* TOUCH SCREEN ACCESSIBILITY */
+
+@media (pointer: coarse) {
+
+  .es-admin-dashboard .es-vendor-chart__legend-item,
+
+  .es-admin-dashboard .es-vendor-chart__manage-button,
+
+  .es-admin-dashboard .es-order-chart__month,
+
+  .es-admin-dashboard .es-order-status__row {
+    min-height: 44px;
+  }
+
+}
+/* ==========================================
+   BALANCED DETAIL PANELS
+   Order Status & Recent Activities
+   ========================================== */
+
+.es-admin-dashboard__details-grid {
+  align-items: stretch;
+}
+
+.es-admin-dashboard__details-grid > .es-admin-dashboard__panel {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================
+   ORDER STATUS DISTRIBUTION
+   ========================================== */
+
+.es-admin-dashboard .es-order-status {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.es-admin-dashboard .es-order-status__row {
+  min-height: 30px;
+}
+
+/* ==========================================
+   RECENT ACTIVITIES - SAME HEIGHT, MORE COMPACT
+   ========================================== */
+
+.es-admin-dashboard .es-recent-activities {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.es-admin-dashboard .es-recent-activities__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.es-admin-dashboard .es-recent-activities__item {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  padding: 0;
+  flex: 1;
+  min-height: 0;
+}
+
+.es-admin-dashboard .es-recent-activities__content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  min-height: 0;
+}
+
+.es-admin-dashboard .es-recent-activities__title {
+  font-size: 15px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.es-admin-dashboard .es-recent-activities__description {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* last item line hidden */
+.es-admin-dashboard .es-recent-activities__item:last-child
+.es-recent-activities__line {
+  visibility: hidden;
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+@media (max-width: 1024px) {
+  .es-admin-dashboard .es-recent-activities__item {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .es-admin-dashboard .es-recent-activities__content {
+    padding: 9px 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .es-admin-dashboard__details-grid > .es-admin-dashboard__panel {
+    height: auto;
+  }
+
+  .es-admin-dashboard .es-recent-activities,
+  .es-admin-dashboard .es-order-status {
+    height: auto;
+  }
+
+  .es-admin-dashboard .es-recent-activities__item {
+    grid-template-columns: 40px minmax(0, 1fr);
+  }
+}
+/* ==========================================
+   FINAL ORDER STATUS ENHANCEMENT
+   ========================================== */
+
+.es-admin-dashboard__details-grid {
+  align-items: stretch;
+}
+
+.es-admin-dashboard__details-grid
+> .es-admin-dashboard__panel {
+  height: auto;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+/* ORDER STATUS PANEL */
+
+.es-admin-dashboard
+.es-admin-dashboard__panel.es-order-status {
+  display: flex;
+  flex-direction: column;
+
+  height: auto;
+  min-height: 0;
+
+  gap: 10px;
+  padding: 14px;
+}
+
+/* PANEL HEADING */
+
+.es-admin-dashboard
+.es-order-status__heading {
+  align-items: center;
+  gap: 8px;
+}
+
+.es-admin-dashboard
+.es-order-status
+.es-admin-dashboard__panel-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.es-admin-dashboard
+.es-order-status
+.es-admin-dashboard__panel-description {
+  margin: 3px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* TOTAL ORDER LABEL */
+
+.es-admin-dashboard
+.es-order-status__total {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 9px;
+
+  background: var(--es-secondary);
+  color: var(--es-primary);
+
+  border-radius: 7px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* DISTRIBUTE AVAILABLE SPACE */
+
+.es-admin-dashboard
+.es-order-status__distribution {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  justify-content: space-between;
+  gap: 4px;
+
+  min-height: 0;
+}
+
+/* INDIVIDUAL STATUS ROW */
+
+.es-admin-dashboard
+.es-order-status__row {
+  display: grid;
+
+  grid-template-columns:
+    9px minmax(88px, 116px)
+    minmax(0, 1fr) auto;
+
+  align-items: center;
+
+  gap: 8px;
+
+  min-height: 32px;
+  padding: 6px 8px;
+
+  background: var(--es-surface-soft);
+
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  box-sizing: border-box;
+}
+
+.es-admin-dashboard
+.es-order-status__row:hover {
+  background: var(--es-blue-50);
+  border-color: var(--es-blue-100);
+}
+
+.es-admin-dashboard
+.es-order-status__row--active,
+
+.es-admin-dashboard
+.es-order-status__row--active:hover {
+  background: var(--es-secondary);
+  border-color: var(--es-border-active);
+}
+
+/* STATUS INDICATOR */
+
+.es-admin-dashboard
+.es-order-status__dot {
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+}
+
+/* STATUS TYPOGRAPHY */
+
+.es-admin-dashboard
+.es-order-status__label {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  color: var(--es-text-secondary);
+}
+
+.es-admin-dashboard
+.es-order-status__count {
+  min-width: 30px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: var(--es-text);
+
+  text-align: right;
+}
+
+/* HORIZONTAL STATUS BARS */
+
+.es-admin-dashboard
+.es-order-status__track {
+  height: 9px;
+
+  background: var(--es-border);
+  border-radius: 999px;
+}
+
+.es-admin-dashboard
+.es-order-status__bar {
+  border-radius: 999px;
+}
+
+/* SUMMARY CARD */
+
+.es-admin-dashboard
+.es-order-status__detail {
+  margin-top: 0;
+
+  padding: 9px 11px;
+
+  background: var(--es-secondary);
+
+  border: 1px solid var(--es-blue-100);
+  border-radius: 8px;
+
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.es-admin-dashboard
+.es-order-status__detail span {
+  color: var(--es-primary);
+  font-weight: 500;
+}
+
+.es-admin-dashboard
+.es-order-status__detail strong {
+  color: var(--es-primary);
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 1024px) {
+
+  .es-admin-dashboard__details-grid {
+    align-items: start;
+  }
+
+  .es-admin-dashboard
+  .es-order-status__distribution {
+    flex: initial;
+    justify-content: flex-start;
+    gap: 5px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .es-admin-dashboard
+  .es-order-status__row {
+    grid-template-columns:
+      8px 92px minmax(0, 1fr) auto;
+
+    min-height: 36px;
+    gap: 6px;
+  }
+
+  .es-admin-dashboard
+  .es-order-status__label {
+    font-size: 12px;
+  }
+
+}
+
+@media (pointer: coarse) {
+
+  .es-admin-dashboard
+  .es-order-status__row {
+    min-height: 44px;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .es-admin-dashboard
+  .es-order-status__row {
+    grid-template-columns:
+      7px 78px minmax(0, 1fr) auto;
+
+    gap: 5px;
+    padding: 6px;
+  }
+
+  .es-admin-dashboard
+  .es-order-status__label {
+    font-size: 11px;
+  }
+
+}
+
+/* RESTORE COMPACT RECENT ACTIVITIES */
+
+.es-admin-dashboard
+.es-admin-dashboard__panel.es-recent-activities {
+  gap: 7px;
+  padding: 12px;
+  box-sizing: border-box;
+  height: auto;
+}
+
+/* Heading */
+
+.es-admin-dashboard .es-recent-activities__heading {
+  gap: 8px;
+}
+
+.es-admin-dashboard .es-recent-activities__groups {
+  gap: 10px;
+}
+
+.es-admin-dashboard .es-recent-activities__group {
+  gap: 7px;
+}
+
+/* Timeline */
+
+.es-admin-dashboard .es-recent-activities__list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: initial;
+}
+
+.es-admin-dashboard .es-recent-activities__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 0;
+  flex: initial;
+}
+
+/* Activity icons */
+
+.es-admin-dashboard .es-recent-activities__icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+}
+
+.es-admin-dashboard .es-recent-activities__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Compact activity cards */
+
+.es-admin-dashboard .es-recent-activities__content {
+  padding: 6px 8px;
+  gap: 2px;
+  border-radius: 8px;
+}
+
+.es-admin-dashboard .es-recent-activities__item-header {
+  gap: 3px 8px;
+}
+
+.es-admin-dashboard .es-recent-activities__title {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.es-admin-dashboard .es-recent-activities__description {
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.es-admin-dashboard .es-recent-activities__timestamp {
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.es-admin-dashboard .es-recent-activities__category {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .es-admin-dashboard
+  .es-admin-dashboard__panel.es-recent-activities {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .es-admin-dashboard .es-recent-activities__title,
+  .es-admin-dashboard .es-recent-activities__description {
+    font-size: 12px;
+  }
+
+  .es-admin-dashboard .es-recent-activities__content {
+    padding: 9px;
+  }
+
+}
+
+/* ==========================================
+   FINAL BALANCED COMPACT PANELS
+   ========================================== */
+
+/* Equal panel height */
+
+.es-admin-dashboard__details-grid {
+  align-items: stretch;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.es-admin-dashboard__details-grid
+> .es-admin-dashboard__panel {
+  height: auto;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+/* COMPACT ORDER STATUS */
+
+.es-admin-dashboard
+.es-admin-dashboard__panel.es-order-status {
+  height: auto;
+  padding: 12px;
+  gap: 7px;
+}
+
+/* Compact header */
+
+.es-admin-dashboard .es-order-status__heading {
+  gap: 6px;
+}
+
+.es-admin-dashboard .es-order-status__total {
+  padding: 4px 7px;
+  font-size: 11px;
+}
+
+/* Compact status distribution */
+
+.es-admin-dashboard .es-order-status__distribution {
+  flex: 1;
+  gap: 3px;
+  justify-content: space-between;
+}
+
+/* Compact rows */
+
+.es-admin-dashboard .es-order-status__row {
+  min-height: 24px;
+  padding: 2px 7px;
+  gap: 8px;
+  line-height: 1.3;
+  border-radius: 6px;
+}
+
+/* Preserve readable typography */
+
+.es-admin-dashboard .es-order-status__label {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.es-admin-dashboard .es-order-status__count {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.es-admin-dashboard .es-order-status__dot {
+  width: 8px;
+  height: 8px;
+}
+
+.es-admin-dashboard .es-order-status__track {
+  height: 8px;
+}
+
+/* Compact summary card */
+
+.es-admin-dashboard .es-order-status__detail {
+  margin-top: 0;
+  padding: 6px 9px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.es-admin-dashboard .es-order-status__detail strong {
+  font-size: 13px;
+}
+
+/* RECENT ACTIVITIES */
+/* Preserve existing compact timeline */
+
+.es-admin-dashboard
+.es-admin-dashboard__panel.es-recent-activities {
+  height: auto;
+  min-height: 0;
+  padding: 12px;
+  gap: 7px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+  .es-admin-dashboard__details-grid {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .es-admin-dashboard .es-order-status__distribution {
+    flex: initial;
+    justify-content: flex-start;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .es-admin-dashboard__details-grid
+  > .es-admin-dashboard__panel {
+    height: auto;
+    padding: 12px;
+  }
+
+  .es-admin-dashboard .es-order-status__row {
+    min-height: 32px;
+  }
+
+  .es-admin-dashboard .es-order-status__label {
+    font-size: 12px;
+  }
+
+}
+
+/* TOUCH ACCESSIBILITY */
+
+@media (pointer: coarse) {
+
+  .es-admin-dashboard .es-order-status__row {
+    min-height: 44px;
+  }
+
+}

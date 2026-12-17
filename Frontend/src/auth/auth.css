@@ -1,0 +1,135 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f6fb;
+  color: #17233c;
+}
+
+.es-auth-card {
+  width: min(440px, calc(100% - 32px));
+  margin: 65px auto;
+  padding: 36px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(25, 45, 80, 0.08);
+}
+
+.es-auth-card h1 {
+  margin: 0 0 28px;
+  color: #172d52;
+  font-size: 28px;
+  text-align: center;
+}
+
+.es-auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.es-auth-card form div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.es-auth-card label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #34435d;
+}
+
+.es-auth-card input,
+.es-auth-card select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d8dfeb;
+  border-radius: 9px;
+  background: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.es-auth-card input:focus,
+.es-auth-card select:focus {
+  border-color: #3975d7;
+  box-shadow: 0 0 0 3px rgba(57, 117, 215, 0.12);
+}
+
+.es-auth-card small {
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.es-auth-card button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #234b85;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.es-auth-card button:hover {
+  background: #183967;
+}
+
+.es-auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.es-auth-card p {
+  margin-top: 22px;
+  color: #64748b;
+  font-size: 14px;
+  text-align: center;
+}
+
+.es-auth-card a {
+  color: #2864b5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.es-auth-card a:hover {
+  text-decoration: underline;
+}
+
+.es-auth-card [role="alert"] {
+  margin: 0;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #c03939;
+  font-size: 13px;
+  text-align: left;
+}
+
+.es-auth-card ul {
+  padding-left: 20px;
+  color: #c03939;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .es-auth-card {
+    margin: 28px auto;
+    padding: 25px 20px;
+  }
+
+  .es-auth-card h1 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,40 @@
+.es-workspace { display: grid; gap: 1rem; min-width: 0; width: 100%; }
+.es-workspace-card, .es-workspace-scroll {
+  min-width: 0; background: white; border: 1px solid #dce6f4; border-radius: 16px; padding: clamp(.8rem, 2vw, 1.5rem);
+}
+.es-workspace-card { overflow-wrap: anywhere; }
+.es-workspace-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
+.es-workspace-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-block: .6rem; }
+.es-workspace-form { display: grid; gap: .8rem; max-width: 44rem; }
+.es-workspace-form label { display: grid; gap: .35rem; }
+.es-workspace :is(input, textarea, select) { width: 100%; min-width: 0; font: inherit; color: inherit; background: white; border: 1px solid #8ea4c0; border-radius: 8px; padding: .5rem; }
+.es-workspace button, .es-workspace-button { font: inherit; color: white; background: #174dac; border: 1px solid #174dac; border-radius: 8px; padding: .5rem .85rem; cursor: pointer; }
+.es-workspace button:disabled { opacity: .56; cursor: default; }
+.es-workspace-scroll { overflow-x: auto; }
+.es-workspace table { width: 100%; border-collapse: collapse; text-align: left; }
+.es-workspace :is(th, td) { padding: .65rem; border-bottom: 1px solid #e2eaf6; }
+.es-workspace-error { padding: .8rem; background: #fff1f1; color: #9c2232; border-radius: 8px; }
+.es-workspace-error ul:empty { display: none; }
+.es-workspace-market { min-height: 100vh; }
+.es-workspace-market .es-workspace { padding: clamp(.7rem, 3vw, 2rem); margin-inline: auto; max-width: 88rem; }
+.es-workspace-market-nav { display: flex; flex-wrap: wrap; gap: .75rem 1rem; padding: .75rem clamp(.7rem, 3vw, 2rem); background: #e9f1ff; }
+.es-workspace-market-nav a { color: #174dac; font-weight: 650; }
+
+dialog.r05-dialog {
+  width: min(calc(100% - 1.5rem), 46rem); max-height: calc(100dvh - 2rem); overflow: auto;
+  border: 1px solid #dce6f4; border-radius: 16px; background: white; color: #17233c; padding: 0;
+}
+dialog.r05-dialog--wide { width: min(calc(100% - 1.5rem), 66rem); }
+.r05-dialog::backdrop { background: #10244790; }
+.r05-dialog-header {
+  display: flex; justify-content: space-between; align-items: start; gap: .75rem;
+  border-bottom: 1px solid #dce6f4; padding: 1rem;
+}
+.r05-dialog-header h2 { margin: .35rem 0 0; }
+.r05-dialog-body { padding: 1rem; }
+.r05-dialog-close { background: #eef4ff; color: #174dac; border: 0; border-radius: 8px; padding: .35rem .65rem; cursor: pointer; }
+.es-vprofile-store__identity { min-width: 0; overflow-wrap: anywhere; }
+.marketplace-navbar__brand { text-decoration: none; color: inherit; }
+@media (max-width: 600px) {
+  .es-auth-card { margin-block: 1rem; padding: 1.25rem; }
+}

@@ -1,0 +1,227 @@
+
+/* ==================================================
+   EVENT SUPPLY COMMAND CENTER
+   Dashboard Design System
+
+   Modern - Professional - Event-Oriented - Bento UI
+   Scope: Admin Center & Vendor Center
+   ================================================== */
+
+.es-dashboard-shell {
+
+  /* 01. BRAND COLORS */
+
+  --es-primary: #013880;
+  --es-primary-hover: #012b63;
+  --es-primary-deep: #012b63;
+
+  --es-secondary: #e8f1fc;
+
+  --es-accent: #60a5fa;
+  --es-illustration-accent: #93c5fd;
+
+  --es-blue-50: #eff6ff;
+  --es-blue-100: #dbeafe;
+  --es-blue-200: #bfdbfe;
+  --es-blue-500: #3b82f6;
+
+
+  /* 02. SURFACE COLORS */
+
+  --es-background: #f5f7fa;
+  --es-surface: #ffffff;
+
+  --es-surface-soft: #f8fafc;
+  --es-surface-highlight: #e8f1fc;
+
+  --es-border: #e2e8f0;
+  --es-border-soft: #eef2f7;
+  --es-border-active: #bfdbfe;
+
+
+  /* 03. TEXT COLORS */
+
+  --es-text: #0f172a;
+  --es-text-secondary: #334155;
+  --es-text-muted: #64748b;
+  --es-text-subtle: #94a3b8;
+
+  --es-text-inverse: #ffffff;
+  --es-text-on-primary: #bfdbfe;
+
+
+  /* 04. SEMANTIC STATUS COLORS */
+
+  --es-success: #15803d;
+  --es-success-bg: #f0fdf4;
+  --es-success-accent: #16a34a;
+
+  --es-warning: #b45309;
+  --es-warning-bg: #fff7ed;
+  --es-warning-accent: #f59e0b;
+
+  --es-danger: #b91c1c;
+  --es-danger-bg: #fef2f2;
+  --es-danger-accent: #ef4444;
+
+  --es-info: #1d4ed8;
+  --es-info-bg: #eff6ff;
+
+  --es-neutral: #64748b;
+  --es-neutral-bg: #f1f5f9;
+
+
+  /* 05. TYPOGRAPHY */
+
+  --es-font-family:
+    "Inter",
+    Arial,
+    sans-serif;
+
+  --es-font-xs: 11px;
+  --es-font-sm: 12px;
+  --es-font-base: 14px;
+  --es-font-md: 16px;
+  --es-font-lg: 20px;
+  --es-font-xl: 24px;
+  --es-font-2xl: 28px;
+
+  --es-font-statistic: 32px;
+
+  --es-weight-regular: 400;
+  --es-weight-medium: 500;
+  --es-weight-semibold: 600;
+  --es-weight-bold: 700;
+
+  --es-line-height-tight: 1.25;
+  --es-line-height-normal: 1.5;
+  --es-line-height-relaxed: 1.65;
+
+
+  /* 06. SPACING SYSTEM */
+
+  --es-space-1: 4px;
+  --es-space-2: 8px;
+  --es-space-3: 12px;
+  --es-space-4: 16px;
+  --es-space-5: 20px;
+  --es-space-6: 24px;
+  --es-space-8: 32px;
+  --es-space-10: 40px;
+
+  --es-content-gap: 16px;
+  --es-card-padding: 20px;
+
+
+  /* 07. BORDER RADIUS */
+
+  --es-radius-sm: 6px;
+  --es-radius-md: 10px;
+  --es-radius: 16px;
+  --es-radius-lg: 16px;
+  --es-radius-xl: 20px;
+  --es-radius-full: 999px;
+
+  --es-card-radius: 16px;
+  --es-button-radius: 10px;
+  --es-icon-radius: 12px;
+
+
+  /* 08. SHADOW SYSTEM */
+
+  --es-shadow-sm:
+    0 1px 3px rgba(15, 23, 42, 0.04);
+
+  --es-shadow-card:
+    0 2px 8px rgba(15, 23, 42, 0.04);
+
+  --es-shadow-hover:
+    0 6px 20px rgba(1, 56, 128, 0.08);
+
+  --es-shadow-overlay:
+    0 16px 40px rgba(15, 23, 42, 0.12);
+
+
+  /* 09. WORKSPACE LAYOUT */
+
+  --es-sidebar-width: 224px;
+  --es-header-height: 72px;
+  --es-mobile-header-height: 60px;
+  --es-control-min-height: 44px;
+
+
+  /* 10. BRAND GRADIENTS */
+
+  --es-gradient-primary:
+    linear-gradient(
+      135deg,
+      #012b63 0%,
+      #013880 50%,
+      #175cb0 100%
+    );
+
+  --es-gradient-soft:
+    linear-gradient(
+      135deg,
+      #dcecff 0%,
+      #eff6ff 100%
+    );
+
+
+  /* 11. INTERACTION & MOTION */
+
+  --es-transition-fast: 150ms ease;
+  --es-transition-normal: 200ms ease;
+
+  --es-focus-ring: 2px solid var(--es-primary);
+
+}
+
+
+/* ==================================================
+   TABLET DESIGN TOKENS
+   ================================================== */
+
+@media (max-width: 1024px) {
+
+  .es-dashboard-shell {
+    --es-sidebar-width: 208px;
+    --es-content-gap: 14px;
+    --es-card-padding: 18px;
+  }
+
+}
+
+
+/* ==================================================
+   MOBILE DESIGN TOKENS
+   ================================================== */
+
+@media (max-width: 768px) {
+
+  .es-dashboard-shell {
+    --es-content-gap: 12px;
+    --es-card-padding: 16px;
+
+    --es-font-xl: 22px;
+    --es-font-2xl: 24px;
+    --es-font-statistic: 28px;
+
+    --es-card-radius: 14px;
+  }
+
+}
+
+
+/* ==================================================
+   ACCESSIBILITY - REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .es-dashboard-shell {
+    --es-transition-fast: 0ms;
+    --es-transition-normal: 0ms;
+  }
+
+}
